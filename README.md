@@ -1,5 +1,4 @@
 # VectorShift HubSpot Integration - COMPLETED ✅
-
 ## Summary
 I have successfully completed both parts of the VectorShift integrations technical assessment:
 
@@ -100,3 +99,4 @@ npm start
 - `/backend/main.py` - Fixed endpoint naming
 
 The integration is now complete and ready for testing! 🎉
+
